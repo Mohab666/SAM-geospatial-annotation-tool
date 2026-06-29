@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (large binaries - do not commit)
+*.pth
+*.pt
+checkpoints/
+
+# Runtime artifacts produced by the tool
+tool_errors.log
+*.log
+outputs/
+exports/
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/

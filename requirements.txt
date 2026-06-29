@@ -1,0 +1,17 @@
+# Core numerical / imaging
+numpy
+opencv-python
+Pillow
+
+# Geospatial raster I/O (§3.3 image acquisition)
+rasterio
+
+# Deep learning backbone
+torch
+
+# COCO-format export (§3.8.3)
+pycocotools
+
+# Segment Anything Model - not published on PyPI under this name, so it's
+# installed directly from the official Meta Research repository.
+git+https://github.com/facebookresearch/segment-anything.git

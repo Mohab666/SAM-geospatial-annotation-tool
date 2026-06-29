@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sam-segmenter"
+version = "0.1.0"
+description = "Interactive SAM-based image segmentation tool for geospatial and standard imagery, with class-aware annotation, delta-compressed undo history, and multi-format dataset export."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Mohab Hassan" }
+]
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "torch",
+    "rasterio",
+    "Pillow",
+    "pycocotools",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
