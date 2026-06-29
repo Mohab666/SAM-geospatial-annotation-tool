@@ -70,7 +70,7 @@ its original name and signature.
 ## Installation
 
 ```bash
-git clone https://github.com/Mohab666/sam-segmenter.git
+git clone https://github.com/Mohab666/SAM-geospatial-annotation-tool.git
 cd sam-segmenter
 
 python -m venv .venv
