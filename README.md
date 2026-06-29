@@ -71,7 +71,7 @@ its original name and signature.
 
 ```bash
 git clone https://github.com/Mohab666/SAM-geospatial-annotation-tool.git
-cd sam-segmenter
+cd SAM-geospatial-annotation-tool
 
 python -m venv .venv
 source .venv/bin/activate
